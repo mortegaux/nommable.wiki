@@ -37,7 +37,9 @@ To roll back, deploy the previous version tag explicitly, e.g. `ghcr.io/mortegau
 
 Redeploy the service from your Railway or Render dashboard so it picks up the new release, then verify the installed version on the System tab.
 
-[VERIFY] The exact redeploy buttons/steps in the Railway and Render dashboards were not verifiable from the repo files (which only define the build and deploy configuration in `railway.json` / `render.yaml`) — confirm the dashboard steps before publishing this section.
+**Railway:** if your service is connected to the Nommable repo, pushing a new release to the linked branch redeploys automatically (Railway deploys on every push to the linked branch). To force a redeploy without new code, run `railway redeploy` from the CLI, or trigger a redeploy from the service's Deployments view in the dashboard.
+
+**Render:** Render auto-deploys on every push to the linked branch by default. To deploy manually, open the service's **Deploys** page in the Render dashboard → **Manual Deploy** dropdown → **Deploy latest commit** (or **Clear build cache & deploy** for a clean build).
 
 ## Docker Compose
 
