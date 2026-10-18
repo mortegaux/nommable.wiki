@@ -18,7 +18,7 @@ Shopping lists are usually built from a meal plan, not from scratch:
 
 See [Meal Planning](https://github.com/mortegaux/nommable/wiki/Meal-Planning) for the full flow.
 
-> [VERIFY] Which list the plan flow adds to (new list vs. existing), and what screen it lands on after adding — the code navigates to a per-list URL, but the app's routes only define `/shopping-lists`, so the exact landing behavior needs a live check.
+> The plan flow adds the missing ingredients to a list named **Meal Plan Ingredients**, reusing that list if it already exists (it never asks you to pick a list). After adding, the page navigates to `/shopping-lists/<id>`, but that URL has no matching route, so it lands on the app's **Not Found** page even though the items were added. Open **Shopping Lists** in the sidebar and pick the **Meal Plan Ingredients** list to see them.
 
 ## Quick-add
 
