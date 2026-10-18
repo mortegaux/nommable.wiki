@@ -57,7 +57,7 @@ Text and image generation use separate model settings:
 
 You can mix providers: for example, use Google for text and OpenAI for images by adding the optional image API key described above.
 
-> [VERIFY] Whether image generation works when the text provider is Ollama — the image-model list only offers OpenAI and Google models.
+> **Ollama and image generation:** Ollama itself cannot generate images — only the OpenAI and Google providers have image generation in Nommable. If your text provider is Ollama, pick an OpenAI or Google image model in **Image Generation Model** and add the matching key (the **OpenAI API Key for Images** field appears when you pick an OpenAI image model). Without an OpenAI or Google key, image generation fails with "Image generation requires Google AI (Gemini/Imagen) or OpenAI (DALL-E)". Text features keep working on Ollama regardless.
 
 ## Where keys are stored
 
