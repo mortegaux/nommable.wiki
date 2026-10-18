@@ -59,13 +59,18 @@ To stop or restart later: `docker compose down` / `docker compose up -d`.
 
 Railway uses `railway.json` (Dockerfile build, health check on `/health`). Attach a volume mounted at `/data` for persistent storage, and set `BETTER_AUTH_SECRET` and `ENCRYPTION_KEY` as environment variables.
 
-[VERIFY] Exact Railway dashboard click path (new project → deploy from repo → attach volume → set variables) was not verifiable from the repo files — confirm in the Railway dashboard before publishing this section.
+1. In the Railway dashboard, create a **New Project** and choose **Deploy from GitHub repo**. Pick the Nommable repository (connect your GitHub account if prompted). `railway.json` already selects the Dockerfile build and the `/health` health check, so no build settings are needed.
+2. When prompted, choose **Add Variables** and add at minimum `BETTER_AUTH_SECRET` and `ENCRYPTION_KEY` (plus `CORS_ORIGIN` for your public URL). You can also add variables later from the service's **Variables** tab.
+3. Attach persistent storage: open the service's **Settings** tab → **Volumes** → **Add Volume**, with mount path `/data`.
+4. Click **Deploy**. Railway builds from the Dockerfile and deploys; pushes to the linked branch redeploy automatically.
 
 ## Option D: Render
 
 Render uses `render.yaml`. It automatically provisions a 5 GB persistent disk at `/data` and generates `BETTER_AUTH_SECRET` and `ENCRYPTION_KEY` for you.
 
-[VERIFY] Exact Render dashboard click path (new web service → connect repo → confirm disk and generated values) was not verifiable from the repo files — confirm in the Render dashboard before publishing this section.
+1. In the Render dashboard, click **New → Blueprint** and connect the Nommable repository (connect your Git provider account if prompted). Render reads `render.yaml` at the repo root.
+2. Give the Blueprint a name, pick the branch (usually `main`), and review the resources Render will create: one `nommable` web service plus its disk.
+3. Click **Deploy Blueprint**. The `render.yaml` already provisions the 5 GB disk mounted at `/data` and generates `BETTER_AUTH_SECRET` and `ENCRYPTION_KEY` for you — nothing to fill in for those.
 
 ## The first-run setup wizard
 
