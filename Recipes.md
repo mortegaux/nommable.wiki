@@ -70,9 +70,7 @@ On a recipe's detail page, open the **⋯** menu and look under **AI Enhancement
 
 - **Improve Instructions** — AI rewrites the steps. Review the suggestion, then click **Apply Instructions** to replace them.
 - **Add Cooking Tips** — AI suggests tips. Review them, then click **Apply Tips** to add them to the recipe notes.
-- **Optimize Ingredients** — AI suggests ingredient improvements.
-
-> [VERIFY] The exact apply step for Optimize Ingredients — the dialog's apply buttons were confirmed for Improve Instructions and Add Cooking Tips, but the Optimize Ingredients apply action was not fully confirmed from the code read.
+- **Optimize Ingredients** — AI suggests ingredient improvements. This one is **informational only: there is no Apply button**. Review the suggestions (each shows the original → suggested swap plus a reason) and make any changes you want yourself by editing the recipe.
 
 ## Importing recipes
 
