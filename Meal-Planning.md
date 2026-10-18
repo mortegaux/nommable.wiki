@@ -49,7 +49,7 @@ Templates let you reuse a plan's structure and recipes.
 
 On a plan's page, under **Shopping List**, click **🛒 Check Missing Ingredients**. Nommable compares the plan's recipes against your pantry and lists the ingredients you still need, grouped by recipe. Click **+ Add to Shopping List** to add them. If everything is already in your pantry, you'll see **✓ You have all ingredients in your pantry!**
 
-> [VERIFY] Which list the plan flow adds to (new list vs. existing), and what screen it lands on after adding — the code navigates to a per-list URL, but the app's routes only define `/shopping-lists`, so the exact landing behavior needs a live check.
+> What happens: the ingredients go into a shopping list named **Meal Plan Ingredients** — Nommable reuses that list if it already exists (it does not create a new list each time, and never asks you to pick a different list). After adding, the page navigates to `/shopping-lists/<id>`, but that URL has no matching route, so it lands on the app's **Not Found** page even though the items were added successfully. Go back to **Shopping Lists** in the sidebar and open the **Meal Plan Ingredients** list to see them.
 
 ## Kitchen Today
 
