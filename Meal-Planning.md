@@ -1,6 +1,6 @@
 # Meal Planning
 
-Meal plans assign recipes to days and meals. Open **Meal Plans** from the sidebar. A plan also feeds **Kitchen Today**, tonight's dinner, and shopping lists.
+Meal plans assign recipes to days and meals. Open **Meal Plans** from the sidebar. A plan also feeds the **Dashboard**, tonight's dinner, and shopping lists.
 
 ## Creating a plan by hand
 
@@ -51,9 +51,9 @@ On a plan's page, under **Shopping List**, click **🛒 Check Missing Ingredient
 
 > What happens: the ingredients go into a shopping list named **Meal Plan Ingredients** — Nommable reuses that list if it already exists (it does not create a new list each time, and never asks you to pick a different list). After adding, the page navigates to `/shopping-lists/<id>`, but that URL has no matching route, so it lands on the app's **Not Found** page even though the items were added successfully. Go back to **Shopping Lists** in the sidebar and open the **Meal Plan Ingredients** list to see them.
 
-## Kitchen Today
+## Dashboard
 
-**Kitchen Today** is the home screen (it opens by default when you sign in). It pulls together what needs attention today:
+**The Dashboard** is the home screen (it opens by default when you sign in). It pulls together what needs attention today:
 
 - **Next up** — the single most useful next action, with a **Take action** button.
 - **Tonight's plan** — today's planned meals. If nothing is planned today, it shows the next planned meal instead, with a **Plan a meal** link.
@@ -63,7 +63,7 @@ On a plan's page, under **Shopping List**, click **🛒 Check Missing Ingredient
 - **Low stock** — items flagged low stock, plus a footer showing how many items are left on your active shopping lists.
 - **Coming up** — the next planned meal after today.
 
-Kitchen Today is read-only — changes happen on the pantry, meal plan, and batch cooking pages.
+The Dashboard is read-only — changes happen on the pantry, meal plan, and batch cooking pages.
 
 ## See also
 
