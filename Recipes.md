@@ -26,10 +26,10 @@ Note: the form has no nutrition fields. Nutrition data is carried over from impo
 
 ## Organizing recipes
 
-- **Collections** — open **Collections** in the sidebar and click **Create Collection** (a **Name** and optional **Description**). Open a collection and click **Add Recipes** to fill it. To add recipes from the Recipes page, click **Select**, tick recipes, then choose **Add to Collection** in the floating bar.
+- **Collections** — open **Collections** in the sidebar and click **Create Collection** (a **Name** and optional **Description**). Open a collection and click **Add Recipes** to fill it. To add recipes from the Recipes page, hover a recipe card (or press-and-hold it on a touch screen) to reveal its checkbox, tick the recipes you want, then choose **Add to Collection** in the floating bar.
 - **Favorites** — open a recipe and click the heart icon to favorite it. Favorites live in their own collection.
-- **Tags and categories** — on a recipe's detail page, click **Add Tag** to add tags or categories inline. To tag many recipes at once, click **Select** on the Recipes page, tick recipes, then choose **Add Tags/Categories**. To delete many at once, use the same **Select** mode and choose **Delete**.
-- **Bulk actions** — **Select** mode shows checkboxes on cards and a floating bar with **Add Tags/Categories**, **Add to Collection**, and **Delete**. Click **Done** to exit the mode.
+- **Tags and categories** — on a recipe's detail page, click **Add Tag** to add tags or categories inline. To tag many recipes at once, select several recipes (see **Bulk actions** below) and choose **Add Tags/Categories**. To delete many at once, select them the same way and choose **Delete**.
+- **Bulk actions** — there's no Select button. On desktop, hover a card to reveal a round checkbox in the photo's top-left corner; on touch screens, press-and-hold a card. Checking a recipe switches the grid into selection mode: checkboxes show on every card, and clicking a card toggles it instead of opening it. **Shift-click** selects a whole range. A floating bar shows the selection count and offers **Select page**, **Add Tags/Categories**, **Add to Collection**, and **Delete**. The mode ends when the last recipe is unchecked, or when you press **Esc** or the **✕** in the bar. Changing the search or filters clears the selection.
 
 ## Cooking a recipe
 
