@@ -19,12 +19,13 @@ Switching modes takes effect for everyone on the instance, so coordinate with yo
    - **OpenAI (GPT-4o, o1, GPT-4)**
    - **Anthropic (Claude)**
    - **Google AI (Gemini)**
+   - **OpenRouter** — one key gives access to models from many providers (OpenAI, Anthropic, Google, and more) through a single account, for both text and image generation.
    - **Ollama (Local)** — runs on your own hardware; no cloud API key needed.
    - **None (Disable AI)** — turns AI features off.
 4. For cloud providers, paste your key into **API Key**. The field is blank every time you open the page — leave it blank to keep the existing key.
 5. For Ollama, enter the **Base URL** of your Ollama server (for example `http://localhost:11434`). Enter the base URL only — do not include `/api/generate`.
 6. Pick a **Text & Recipe Generation Model**. Leave it on **Default** unless you want a specific model. Click **Refresh models** to fetch the latest models from the provider, or choose **Custom model (enter manually)...** to type any model identifier your provider supports.
-7. Optionally pick an **Image Generation Model**, independent of the text model. If your text provider is Google, Anthropic, or Ollama but you want images from OpenAI, an **OpenAI API Key for Images (Optional)** field appears — fill it in to use an OpenAI image model (such as DALL-E or GPT-Image) alongside another text provider.
+7. Optionally pick an **Image Generation Model**, independent of the text model. With OpenRouter, the same key covers image models too, so no separate image key is needed. If your text provider is Google, Anthropic, or Ollama but you want images from OpenAI, an **OpenAI API Key for Images (Optional)** field appears — fill it in to use an OpenAI image model (such as DALL-E or GPT-Image) alongside another text provider.
 8. Check **Enable AI Features**.
 9. Click **Save Settings**, then **Test Connection** to confirm the key and model work.
 
@@ -33,6 +34,7 @@ Where to get a key (links shown on the settings page itself):
 - OpenAI: platform.openai.com/api-keys
 - Anthropic: console.anthropic.com/settings/keys
 - Google AI: makersuite.google.com/app/apikey
+- OpenRouter: openrouter.ai/keys
 - Ollama: make sure Ollama is running, then pull a model, for example `ollama pull llama3.2`
 
 ## Per-user keys (BYOK)
@@ -41,7 +43,7 @@ If the instance uses per-user keys, each person sets up their own:
 
 1. Go to **Settings → AI Settings**. Admins see the section titled **Your Personal AI Key**; everyone else sees **Your AI Key**.
 2. If the instance is in shared mode, the page simply says **Using the instance shared key** — there is nothing for you to set up, and AI features just work.
-3. In per-user mode, pick your **AI Provider** (OpenAI, Anthropic, Google AI, or Ollama).
+3. In per-user mode, pick your **AI Provider** (OpenAI, Anthropic, Google AI, OpenRouter, or Ollama).
 4. Paste your **API Key** (or enter the **Base URL** for Ollama).
 5. Check **Enable AI features with this key**.
 6. Click **Save key**, then **Test connection** to verify it.
